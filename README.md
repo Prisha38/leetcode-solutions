@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0400-nth-digit](https://github.com/Prisha38/leetcode-solutions/tree/master/0400-nth-digit) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/Prisha38/leetcode-solutions/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Prisha38/leetcode-solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+| [3894-traffic-signal-color](https://github.com/Prisha38/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Prisha38/leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Prisha38/leetcode-solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2678-number-of-senior-citizens](https://github.com/Prisha38/leetcode-solutions/tree/master/2678-number-of-senior-citizens) |
+| [3894-traffic-signal-color](https://github.com/Prisha38/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -300,4 +302,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Prisha38/leetcode-solutions/tree/master/0088-merge-sorted-array) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Prisha38/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
