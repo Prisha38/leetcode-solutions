@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/Prisha38/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1539-kth-missing-positive-number](https://github.com/Prisha38/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
 | [2678-number-of-senior-citizens](https://github.com/Prisha38/leetcode-solutions/tree/master/2678-number-of-senior-citizens) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prisha38/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Prisha38/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/Prisha38/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Prisha38/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prisha38/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Geometry
 |  |
 | ------- |
@@ -308,4 +310,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/Prisha38/leetcode-solutions/tree/master/3894-traffic-signal-color) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prisha38/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prisha38/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prisha38/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prisha38/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
