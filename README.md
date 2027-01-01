@@ -287,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Prisha38/leetcode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Prisha38/leetcode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0278-first-bad-version](https://github.com/Prisha38/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0400-nth-digit](https://github.com/Prisha38/leetcode-solutions/tree/master/0400-nth-digit) |
 | [0450-delete-node-in-a-bst](https://github.com/Prisha38/leetcode-solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Prisha38/leetcode-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -342,4 +343,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Prisha38/leetcode-solutions/tree/master/0169-majority-element) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Prisha38/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
